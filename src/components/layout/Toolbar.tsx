@@ -8,14 +8,14 @@ const Toolbar = () => {
           <div className="flex items-center gap-6">
             <a
               href="tel:+254757090042"
-              className="flex items-center gap-2 hover:text-cyan transition-colors"
+              className="flex items-center gap-2 hover:text-steel-soft transition-colors"
             >
               <Phone size={14} />
               <span>+254 757 090 042</span>
             </a>
             <a
               href="mailto:info@trendgrid.net"
-              className="flex items-center gap-2 hover:text-cyan transition-colors"
+              className="flex items-center gap-2 hover:text-steel-soft transition-colors"
             >
               <Mail size={14} />
               <span>info@trendgrid.net</span>

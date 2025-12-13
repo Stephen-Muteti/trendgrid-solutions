@@ -82,13 +82,13 @@ const Index = () => {
       <section className="hero-gradient text-hero-foreground py-20 md:py-28 lg:py-32">
         <div className="container-custom">
           <div className="max-w-3xl mx-auto text-center">
-            <span className="inline-block px-4 py-2 mb-6 text-sm font-medium bg-cyan/20 text-cyan rounded-full">
+            <span className="inline-block px-4 py-2 mb-6 text-sm font-medium bg-steel-soft/20 text-steel-soft rounded-full">
               Professional IT Consultancy
             </span>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
               Innovative IT Solutions for Modern Businesses
             </h1>
-            <p className="text-lg md:text-xl text-cyan-soft/90 mb-8 max-w-2xl mx-auto">
+            <p className="text-lg md:text-xl text-steel-soft/90 mb-8 max-w-2xl mx-auto">
               From Nairobi to the world — we deliver cutting-edge web development,
               system optimization, and cybersecurity solutions tailored to your needs.
             </p>
@@ -105,8 +105,8 @@ const Index = () => {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-6 mt-10">
               {features.map((feature) => (
-                <div key={feature} className="flex items-center gap-2 text-sm text-cyan-soft">
-                  <CheckCircle2 size={16} className="text-cyan" />
+                <div key={feature} className="flex items-center gap-2 text-sm text-steel-soft">
+                  <CheckCircle2 size={16} className="text-cream-pale" />
                   <span>{feature}</span>
                 </div>
               ))}
@@ -273,7 +273,7 @@ const Index = () => {
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
             Let's Build Something Amazing Together
           </h2>
-          <p className="text-cyan-soft/90 max-w-2xl mx-auto mb-8">
+          <p className="text-steel-soft/90 max-w-2xl mx-auto mb-8">
             Partner with TrendGrid and leverage our expertise to drive your
             business forward with innovative technology solutions.
           </p>

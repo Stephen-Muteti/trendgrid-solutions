@@ -16,10 +16,10 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         // TrendGrid custom variants
-        cta: "bg-cyan text-navy font-semibold hover:bg-cyan-soft shadow-md hover:shadow-lg",
-        ctaOutline: "border-2 border-cyan text-cyan hover:bg-cyan hover:text-navy font-semibold",
-        hero: "bg-cyan text-navy font-semibold hover:bg-cyan-soft shadow-lg hover:shadow-xl px-8",
-        heroOutline: "border-2 border-cyan-pale text-cyan-pale hover:bg-cyan-pale hover:text-navy font-semibold px-8",
+        cta: "bg-steel-soft text-navy font-semibold hover:bg-accent shadow-md hover:shadow-lg",
+        ctaOutline: "border-2 border-steel-soft text-steel-soft hover:bg-steel-soft hover:text-navy font-semibold",
+        hero: "bg-cream-pale text-navy font-semibold hover:bg-cream-pale/90 shadow-lg hover:shadow-xl px-8",
+        heroOutline: "border-2 border-cream-pale text-cream-pale hover:bg-cream-pale hover:text-navy font-semibold px-8",
         navCta: "bg-primary text-primary-foreground font-medium hover:bg-primary/90 shadow-sm",
       },
       size: {

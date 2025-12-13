@@ -128,13 +128,13 @@ const Services = () => {
       <section className="hero-gradient text-hero-foreground py-16 md:py-20">
         <div className="container-custom">
           <div className="max-w-2xl">
-            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-cyan/20 text-cyan rounded-full">
+            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-steel-soft/20 text-steel-soft rounded-full">
               Our Services
             </span>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
               Comprehensive IT Solutions
             </h1>
-            <p className="text-lg text-cyan-soft/90">
+            <p className="text-lg text-steel-soft/90">
               From web development to cybersecurity, we offer end-to-end
               technology services designed for your success.
             </p>
@@ -266,10 +266,10 @@ const Services = () => {
       <section className="section-padding">
         <div className="container-custom">
           <div className="bg-navy rounded-2xl p-8 md:p-12 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-cyan-pale mb-4">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-cream-pale mb-4">
               Need a Custom Solution?
             </h2>
-            <p className="text-cyan-soft/90 max-w-2xl mx-auto mb-8">
+            <p className="text-steel-soft/90 max-w-2xl mx-auto mb-8">
               Every business is unique. Contact us for a tailored proposal that
               addresses your specific requirements and budget.
             </p>
