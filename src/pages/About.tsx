@@ -51,13 +51,13 @@ const About = () => {
       <section className="hero-gradient text-hero-foreground py-16 md:py-20">
         <div className="container-custom">
           <div className="max-w-2xl">
-            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-cyan/20 text-cyan rounded-full">
+            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-steel-soft/20 text-steel-soft rounded-full">
               About TrendGrid
             </span>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
               Your Trusted Technology Partner
             </h1>
-            <p className="text-lg text-cyan-soft/90">
+            <p className="text-lg text-steel-soft/90">
               Based in Nairobi, serving clients worldwide with innovative IT
               solutions tailored to drive business success.
             </p>

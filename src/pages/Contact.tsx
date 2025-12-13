@@ -154,13 +154,13 @@ const Contact = () => {
       <section className="hero-gradient text-hero-foreground py-16 md:py-20">
         <div className="container-custom">
           <div className="max-w-2xl">
-            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-cyan/20 text-cyan rounded-full">
+            <span className="inline-block px-4 py-2 mb-4 text-sm font-medium bg-steel-soft/20 text-steel-soft rounded-full">
               Contact Us
             </span>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
               Let's Start a Conversation
             </h1>
-            <p className="text-lg text-cyan-soft/90">
+            <p className="text-lg text-steel-soft/90">
               Have a project in mind? Get in touch for a free consultation and
               discover how we can help transform your business.
             </p>
@@ -216,10 +216,10 @@ const Contact = () => {
 
               {/* Quick Contact */}
               <div className="bg-navy rounded-xl p-6 text-center">
-                <h3 className="font-display font-semibold text-lg text-cyan-pale mb-2">
+                <h3 className="font-display font-semibold text-lg text-cream-pale mb-2">
                   Prefer to Talk?
                 </h3>
-                <p className="text-sm text-cyan-soft/80 mb-4">
+                <p className="text-sm text-steel-soft/80 mb-4">
                   Schedule a call with our team for immediate assistance.
                 </p>
                 <Button variant="hero" size="lg" className="w-full" asChild>

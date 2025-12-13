@@ -6,57 +6,57 @@
 
 @layer base {
   :root {
-    /* TrendGrid Color Palette */
-    --navy-deep: 220 100% 18%;
-    --blue-primary: 199 100% 36%;
-    --cyan-bright: 189 100% 43%;
-    --cyan-light: 189 77% 72%;
-    --cyan-pale: 189 87% 88%;
+    /* TrendGrid Color Palette - Steel/Slate Theme */
+    --navy-deep: 210 56% 11%;
+    --navy-dark: 219 38% 17%;
+    --steel-medium: 214 30% 36%;
+    --steel-light: 214 22% 56%;
+    --cream: 70 6% 87%;
     
-    --background: 210 20% 98%;
-    --foreground: 220 100% 18%;
+    --background: 70 6% 94%;
+    --foreground: 210 56% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 220 100% 18%;
+    --card-foreground: 210 56% 11%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 100% 18%;
+    --popover-foreground: 210 56% 11%;
 
-    --primary: 199 100% 36%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 214 30% 36%;
+    --primary-foreground: 70 6% 94%;
 
-    --secondary: 189 87% 88%;
-    --secondary-foreground: 220 100% 18%;
+    --secondary: 70 6% 87%;
+    --secondary-foreground: 210 56% 11%;
 
-    --muted: 210 15% 95%;
-    --muted-foreground: 220 20% 40%;
+    --muted: 70 6% 90%;
+    --muted-foreground: 214 22% 45%;
 
-    --accent: 189 100% 43%;
-    --accent-foreground: 220 100% 18%;
+    --accent: 214 22% 56%;
+    --accent-foreground: 210 56% 11%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 70 6% 94%;
 
-    --border: 210 20% 88%;
-    --input: 210 20% 88%;
-    --ring: 199 100% 36%;
+    --border: 214 20% 82%;
+    --input: 214 20% 82%;
+    --ring: 214 30% 36%;
 
     --radius: 0.5rem;
 
     /* Custom Design Tokens */
-    --navy: 220 100% 18%;
-    --blue: 199 100% 36%;
-    --cyan: 189 100% 43%;
-    --cyan-soft: 189 77% 72%;
-    --cyan-pale: 189 87% 88%;
+    --navy: 210 56% 11%;
+    --navy-mid: 219 38% 17%;
+    --steel: 214 30% 36%;
+    --steel-soft: 214 22% 56%;
+    --cream-pale: 70 6% 87%;
     
-    --toolbar-bg: 220 100% 18%;
-    --toolbar-foreground: 189 87% 88%;
+    --toolbar-bg: 210 56% 11%;
+    --toolbar-foreground: 70 6% 87%;
     --navbar-bg: 0 0% 100%;
-    --navbar-foreground: 220 100% 18%;
-    --hero-bg: 220 100% 18%;
-    --hero-foreground: 189 87% 88%;
-    --section-alt: 189 87% 96%;
+    --navbar-foreground: 210 56% 11%;
+    --hero-bg: 210 56% 11%;
+    --hero-foreground: 70 6% 87%;
+    --section-alt: 70 6% 92%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -65,45 +65,45 @@
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-ring: 214 30% 36%;
   }
 
   .dark {
-    --background: 220 100% 8%;
-    --foreground: 189 87% 92%;
+    --background: 210 56% 8%;
+    --foreground: 70 6% 90%;
 
-    --card: 220 100% 12%;
-    --card-foreground: 189 87% 92%;
+    --card: 219 38% 14%;
+    --card-foreground: 70 6% 90%;
 
-    --popover: 220 100% 12%;
-    --popover-foreground: 189 87% 92%;
+    --popover: 219 38% 14%;
+    --popover-foreground: 70 6% 90%;
 
-    --primary: 189 100% 43%;
-    --primary-foreground: 220 100% 18%;
+    --primary: 214 22% 56%;
+    --primary-foreground: 210 56% 11%;
 
-    --secondary: 220 50% 20%;
-    --secondary-foreground: 189 87% 92%;
+    --secondary: 219 38% 20%;
+    --secondary-foreground: 70 6% 90%;
 
-    --muted: 220 50% 15%;
-    --muted-foreground: 189 40% 65%;
+    --muted: 219 38% 20%;
+    --muted-foreground: 214 20% 60%;
 
-    --accent: 199 100% 36%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 214 30% 36%;
+    --accent-foreground: 70 6% 90%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 70 6% 94%;
 
-    --border: 220 50% 20%;
-    --input: 220 50% 20%;
-    --ring: 189 100% 43%;
+    --border: 219 38% 25%;
+    --input: 219 38% 25%;
+    --ring: 214 22% 56%;
 
-    --toolbar-bg: 220 100% 8%;
-    --toolbar-foreground: 189 87% 88%;
-    --navbar-bg: 220 100% 12%;
-    --navbar-foreground: 189 87% 92%;
-    --hero-bg: 220 100% 12%;
-    --hero-foreground: 189 87% 92%;
-    --section-alt: 220 100% 10%;
+    --toolbar-bg: 210 56% 6%;
+    --toolbar-foreground: 70 6% 87%;
+    --navbar-bg: 219 38% 14%;
+    --navbar-foreground: 70 6% 90%;
+    --hero-bg: 219 38% 14%;
+    --hero-foreground: 70 6% 90%;
+    --section-alt: 210 56% 10%;
   }
 }
 
@@ -165,11 +165,11 @@
   }
 
   .text-gradient {
-    @apply bg-gradient-to-r from-[hsl(var(--blue))] to-[hsl(var(--cyan))] bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-[hsl(var(--steel))] to-[hsl(var(--steel-soft))] bg-clip-text text-transparent;
   }
 
   .hero-gradient {
-    background: linear-gradient(135deg, hsl(var(--navy)) 0%, hsl(var(--blue)) 100%);
+    background: linear-gradient(135deg, hsl(var(--navy)) 0%, hsl(var(--navy-mid)) 100%);
   }
 
   .card-hover {
