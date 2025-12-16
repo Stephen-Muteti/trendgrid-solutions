@@ -18,8 +18,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "+254 757 090 042",
-    href: "tel:+254757090042",
+    value: "+254 757 217830",
+    href: "tel:+254757217830",
   },
   {
     icon: Mail,
