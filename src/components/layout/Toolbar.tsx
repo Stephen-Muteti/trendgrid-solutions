@@ -7,7 +7,7 @@ const Toolbar = () => {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-6">
             <a
-              href="tel:+254757090042"
+              href="tel:++254757217830"
               className="flex items-center gap-2 hover:text-steel-soft transition-colors"
             >
               <Phone size={14} />
