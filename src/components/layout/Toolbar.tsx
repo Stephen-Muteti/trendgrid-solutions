@@ -11,7 +11,7 @@ const Toolbar = () => {
               className="flex items-center gap-2 hover:text-steel-soft transition-colors"
             >
               <Phone size={14} />
-              <span>+254 757 090 042</span>
+              <span>+254 757 217830</span>
             </a>
             <a
               href="mailto:info@trendgrid.net"
